@@ -17,4 +17,10 @@
 - GraphQL API : 필요한 데이터만 요청할 수 있도록 설계된 유연한 쿼리 기반 API이다.
 - 브라우저 내장 API : DOM API, Canvas API 등 브라우저에서 제공하는 기능 제어용 API이다.
 
+　
+## 🧠 Restfull 이 의미하는 바는 무엇인가?
+- REST는 일종의 설계 원칙이다.자원을 URI로 표현하고, HTTP 메서드로 행위를 나누는 방식을 이야기한다.
+- RESTful은 그 REST 원칙을 잘 지켜서 만든 API를 말하는 것 이다.
+- 정리 : REST는 개념이고, RESTful은 그 개념을 잘 반영한 구현이다
+
 
